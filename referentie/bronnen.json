@@ -1,0 +1,336 @@
+{
+ "ontwerpers": [
+  {
+   "naam": "onbekend",
+   "rol": "architect"
+  },
+  {
+   "naam": "Jan Weyts",
+   "rol": "architect theater 2008 (achterbouw)"
+  },
+  {
+   "naam": "Jabik Veenbaas",
+   "rol": "dichter"
+  }
+ ],
+ "bronnen": [
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "AHN",
+   "titel": "Actueel Hoogtebestand Nederland (DSM en DTM, 0,5 m)",
+   "maker": "Het Waterschapshuis / Rijkswaterstaat",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCapabilities",
+   "onderdelen": "hoogtes, erf en begroeiing",
+   "opgehaald": "2026-12-26T12:11:56Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "LUCHT",
+   "titel": "Luchtfoto's 2026, 2025, 2024",
+   "maker": "Beeldmateriaal Nederland",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/deed.nl",
+   "naamsvermelding": "Beeldmateriaal.nl, via PDOK (uitsnede)",
+   "url": "https://www.beeldmateriaal.nl/",
+   "onderdelen": "plattegrond en daken",
+   "opgehaald": "2026-12-26T12:11:56Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "3DBAG",
+   "titel": "3DBAG, gebouwen lod 2.2",
+   "maker": "3D geoinformation research group (TU Delft) en 3DGI",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/",
+   "naamsvermelding": "© 3DBAG by 3D geoinformation research group and 3DGI",
+   "url": "https://docs.3dbag.nl/en/copyright/",
+   "onderdelen": "buurpanden in de renders en het eerste blokmodel",
+   "opgehaald": "2026-12-26T12:11:56Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "BAG",
+   "titel": "Basisregistratie Adressen en Gebouwen (via 3DBAG en PDOK Locatieserver)",
+   "maker": "Kadaster",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&request=GetCapabilities",
+   "onderdelen": "omtrek",
+   "opgehaald": "2026-12-26T12:11:56Z"
+  },
+  {
+   "soort": "foto",
+   "titel": "BergenopZoom-moeregrebstraat-243594.jpg",
+   "maker": "Pim van Tend",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "",
+   "datum": "2024-08-24 14:16:44",
+   "url": "https://commons.wikimedia.org/wiki/File:BergenopZoom-moeregrebstraat-243594.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1236915330",
+   "sha1_origineel": "260ca2600121443fc7308d16b3b41d04e555f209",
+   "bestand": "BergenopZoom-moeregrebstraat-243594.jpg",
+   "sha256": "938852256b8589b10246394d4b05465afc89ca677e3bbac7709e53ad88011be9",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T12:12:09Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B01",
+   "onderdelen": "straatgevel, dakkapellen, poort, letters, zwijnskop"
+  },
+  {
+   "soort": "webpagina",
+   "titel": "Café Het Zwijnshoofd, Denissen sinds 1880",
+   "maker": "Het Zwijnshoofd",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://www.hetzwijnshoofd.nl/",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "feiten"
+   ],
+   "onderdelen": null,
+   "toestemming": null,
+   "opgehaald": "2026-12-26T13:34:23Z",
+   "id": "B02"
+  },
+  {
+   "soort": "webpagina",
+   "titel": "Het Zwijnshoofd, Bergen op Zoom",
+   "maker": "TheaterEncyclopedie",
+   "licentie": "onbekend",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://theaterencyclopedie.nl/wiki/Het_Zwijnshoofd,_Bergen_op_Zoom",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "feiten"
+   ],
+   "onderdelen": null,
+   "toestemming": null,
+   "opgehaald": "2026-12-26T13:34:23Z",
+   "id": "B03"
+  },
+  {
+   "soort": "foto",
+   "titel": "Recensie BAM Voyage, foto's binnenplein Het Zwijnshoofd",
+   "maker": "De cultuurverslaggever",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://cultuurverslaggever.nl/Voyage/",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "galerij, theatergevel, binnenplaats",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T13:42:42Z",
+   "id": "B04"
+  },
+  {
+   "soort": "foto",
+   "titel": "Café Het Zwijnshoofd decor voor klucht Het Elfde Gebod (groepsfoto binnenplaats)",
+   "maker": "BN DeStem",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://www.bndestem.nl/bergen-op-zoom/cafe-het-zwijnshoofd-decor-voor-klucht-het-elfde-gebod-publiek-zal-verrast-zijn~a9d7b115/",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "voorbeeld"
+   ],
+   "onderdelen": "tuinmuur, kinderkopjes",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T13:42:42Z",
+   "id": "B05"
+  },
+  {
+   "soort": "foto",
+   "titel": "Vestzaktheater Het Zwijnshoofd (foto's poort en gevel)",
+   "maker": "VVV Brabantse Wal",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://www.vvvbrabantsewal.nl/nl/locaties/1364924988/vestzaktheater-het-zwijnshoofd",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "voorbeeld"
+   ],
+   "onderdelen": "poort, doorrit, letters, zwijnskop",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T13:42:42Z",
+   "id": "B06"
+  },
+  {
+   "soort": "foto",
+   "titel": "Café Het Zwijnshoofd (avondfoto)",
+   "maker": "Uitagenda",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://www.uitagenda.nl/locaties/cafe-het-zwijnshoofd",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "voorbeeld"
+   ],
+   "onderdelen": "doorrit",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T13:42:42Z",
+   "id": "B07"
+  },
+  {
+   "soort": "foto",
+   "titel": "Gevelstenen Bergen op Zoom (zwijnskop)",
+   "maker": "gevelstenen.net",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://www.gevelstenen.net/kerninventarisatie/plaatsenNed/BergenopZoom.htm",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "voorbeeld"
+   ],
+   "onderdelen": "zwijnskop",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T13:42:42Z",
+   "id": "B08"
+  },
+  {
+   "soort": "foto",
+   "titel": "Sessie op de binnenplaats van Het Zwijnshoofd",
+   "maker": "Crossroads Radio",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://www.crossroadsradio.nl/sessies/sessiearchief/sessies-2024/pickleweed",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "binnenplaats, achtergevel",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T14:52:53Z",
+   "id": "B09"
+  },
+  {
+   "soort": "foto",
+   "titel": "Binnenplaats met torentje",
+   "maker": "onbekend (aangeleverd als voorbeeld)",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": null,
+   "herkomst": "Aangeleverd in gesprek; herkomst onbekend. Alleen bekeken en opgemeten, niet opgenomen.",
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "torentje, zaalgevel, achtergevel",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T14:52:53Z",
+   "id": "B10"
+  },
+  {
+   "soort": "foto",
+   "titel": "Poort met paneel en zwijnskop",
+   "maker": "onbekend (aangeleverd als voorbeeld)",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": null,
+   "herkomst": "Aangeleverd in gesprek; herkomst onbekend. Alleen bekeken en opgemeten, niet opgenomen.",
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "poort, paneel, letters, zwijnskop",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T14:52:53Z",
+   "id": "B11"
+  },
+  {
+   "soort": "foto",
+   "titel": "Fotocollage met de doorrit en de poort",
+   "maker": "onbekend (aangeleverd als voorbeeld)",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": null,
+   "herkomst": "Aangeleverd in gesprek; herkomst onbekend. Alleen bekeken en opgemeten, niet opgenomen.",
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "doorrit, poort",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T14:52:53Z",
+   "id": "B12"
+  },
+  {
+   "soort": "foto",
+   "titel": "Zijgevel met muurgedicht (twee foto's)",
+   "maker": "onbekend (aangeleverd als voorbeeld)",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": null,
+   "herkomst": "Aangeleverd in gesprek; herkomst onbekend. Alleen bekeken en opgemeten, niet opgenomen.",
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "zijgevel, muurgedicht",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T14:52:53Z",
+   "id": "B13"
+  }
+ ]
+}

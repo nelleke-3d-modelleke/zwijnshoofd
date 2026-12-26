@@ -20,12 +20,12 @@ Foto's van de straatgevel, de poort en de binnenplaats (bekeken en opgemeten, ni
 - Daken, tuinmuur en parasols: luchtfoto's van 2021 tot en met 2026.
 - Poort, lijst, letters, zwijnskop en doorrit: foto's van de poort. Reken op ongeveer 5 cm, in de doorrit op 10 cm.
 - Zijgevel met lijst, rond raam en muurgedicht: een foto vanaf de straat, teruggerekend op ongeveer 10 cm. De topgevel ligt volgens de laserhoogte ongeveer 25 cm terug.
-- Torentje, zaalgevel en achtergevel van het voorhuis: een foto van de binnenplaats, teruggerekend op ongeveer 5 cm. De hoogte van de windvaan klopt met de laserhoogte.
+- Torentje, zaalgevel, galerij en achtergevel van het voorhuis: twee foto's van de binnenplaats, teruggerekend op ongeveer 5 cm. De hoogte van de windvaan klopt met de laserhoogte.
 
 ## Aangenomen
 - De cafédeur aan de straat en de indeling van de ramen; op de foto zijn die maar schuin te zien.
 - De gevel van de zaal aan de steeg en de zijden van het torentje die op geen foto staan.
-- De drie bogen van de galerij zijn van een foto afgeleid, op ongeveer 15 cm.
+- De maten en plaats van de lage ramen en panelen achter in de galerij, op ongeveer 25 cm.
 - De luiken van de zaal staan in het model open. Op de foto zijn ze dicht. Dat ze naar binnen draaien is een aanname.
 - De vergulde kop op het torentje is op de foto klein. De vorm is benaderd.
 - De tafels en parasols; een van de twee parasols is ingeklapt om de galerij te laten zien.

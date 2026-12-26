@@ -25,5 +25,6 @@ Gemaakt met `bronnen.py lijst` uit `bronnen.json`. Per bron staat er wie de make
 | B11 | Poort met paneel en zwijnskop | onbekend (aangeleverd als voorbeeld) | alle rechten voorbehouden | maten afgelezen, als voorbeeld bij het tekenen: poort, paneel, letters, zwijnskop | 2026-12-26 |
 | B12 | Fotocollage met de doorrit en de poort | onbekend (aangeleverd als voorbeeld) | alle rechten voorbehouden | maten afgelezen, als voorbeeld bij het tekenen: doorrit, poort | 2026-12-26 |
 | B13 | Zijgevel met muurgedicht (twee foto's) | onbekend (aangeleverd als voorbeeld) | alle rechten voorbehouden | maten afgelezen, als voorbeeld bij het tekenen: zijgevel, muurgedicht | 2026-12-26 |
+| B14 | Binnenplaats met galerij en zaalgevel | onbekend (aangeleverd als voorbeeld) | alle rechten voorbehouden | maten afgelezen, als voorbeeld bij het tekenen: galerij, zaalgevel, toneelgebouw, daken | 2026-12-26 |
 
 Foto's staan niet in deze repo, tenzij erbij staat dat ze getoond worden. Klopt er iets niet, of wil je dat een bron wordt verwijderd? Open een issue in deze repo.

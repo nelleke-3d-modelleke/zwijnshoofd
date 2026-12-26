@@ -331,6 +331,26 @@
    "toestemming": null,
    "opgehaald": "2026-12-26T14:52:53Z",
    "id": "B13"
+  },
+  {
+   "soort": "foto",
+   "titel": "Binnenplaats met galerij en zaalgevel",
+   "maker": "onbekend (aangeleverd als voorbeeld)",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": null,
+   "herkomst": "Aangeleverd in gesprek; herkomst onbekend. Alleen bekeken en opgemeten, niet opgenomen.",
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "galerij, zaalgevel, toneelgebouw, daken",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T14:52:53Z",
+   "id": "B14"
   }
  ]
 }
